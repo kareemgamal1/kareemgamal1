@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Kareem 👋
 
-<!--
-**kareemgamal1/kareemgamal1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer with 3+ years of experience, currently working as an SDE II at noon.
 
-Here are some ideas to get you started:
+Currently expanding my backend development knowledge, system design, and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of work, you'll usually find me training no-gi BJJ, travelling, or taking photos.
+
+### Tech I work with
+
+* React, Next.js, TypeScript
+* TanStack ecosystem, Tailwind CSS
+* Node.js, Strapi
+* Jest, Playwright
+
+### Find me elsewhere
+
+* [LinkedIn](https://www.linkedin.com/in/kareemgamaal/)
+* [Photography](https://www.instagram.com/seenbykareem/)
