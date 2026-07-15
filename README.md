@@ -1,8 +1,8 @@
 ## Hi, I'm Kareem 👋
 
-Frontend engineer with 3+ years of experience, currently working as an SDE II at noon.
+Frontend engineer with 3+ years of experience, currently working as an SDE II at [noon](https://www.noon.com/), a leading e-commerce platform in the Middle East.
 
-Currently expanding my backend development knowledge, system design, and AI-powered applications.
+Currently expanding my knowledge of backend development, system design, and AI-powered applications.
 
 Outside of work, you'll usually find me training no-gi BJJ, travelling, or taking photos.
 
