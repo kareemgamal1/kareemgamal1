@@ -11,7 +11,7 @@ Outside of work, you'll usually find me training no-gi BJJ, travelling, or takin
 * React, Next.js, TypeScript
 * TanStack ecosystem, Tailwind CSS
 * Node.js, Strapi
-* Jest, Playwright
+* Vitest, Playwright
 
 ### Find me elsewhere
 
